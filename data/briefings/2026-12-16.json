@@ -1,7 +1,106 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T00:48:26.064204+00:00",
+  "generated_at": "2026-12-16T15:40:58.244670+00:00",
   "items": [
+    {
+      "title": "Sam&#8217;s Club Debuts In-Store Ad Units, Meta Retargeting",
+      "url": "https://www.adweek.com/commerce/sams-club-debuts-in-store-ad-units-meta-retargeting/",
+      "source": "Adweek",
+      "region": "international",
+      "topic": "marketing",
+      "published": "2026-12-16T10:00:00+00:00",
+      "summary": "New displays in stores will pair physical products with digital ads.",
+      "score": 6.29,
+      "id": "61f35e777cd6"
+    },
+    {
+      "title": "Why Dentsu’s iProspect sees PMPs taking 70% of programmatic spend for some clients",
+      "url": "https://digiday.com/media-buying/why-dentsus-iprospect-sees-pmps-taking-70-of-programmatic-spend-for-some-clients/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "region": "international",
+      "topic": "marketing",
+      "published": "2026-12-16T05:01:00+00:00",
+      "summary": "Sell-side decisioning is starting to speed things up and Dentsu’s iProspect plans to go a lot further on it next year,",
+      "score": 3.67,
+      "id": "295c02ca8218"
+    },
+    {
+      "title": "AppLovin makes formal $1.5 billion offer for Criteo after years of takeover speculation",
+      "url": "https://digiday.com/media-buying/applovin-makes-formal-1-5-billion-offer-for-criteo-after-years-of-takeover-specluation/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "region": "international",
+      "topic": "marketing",
+      "published": "2026-12-16T14:28:59+00:00",
+      "summary": "The development brings speculation over rumors of a private equity takeover to an end.",
+      "score": 2.85,
+      "id": "ceee9434a2fa"
+    },
+    {
+      "title": "AppLovin Makes $1.5B Binding Cash Offer for Criteo",
+      "url": "https://www.adweek.com/commerce/applovin-makes-15b-binding-cash-offer-for-criteo/",
+      "source": "Adweek",
+      "region": "international",
+      "topic": "marketing",
+      "published": "2026-12-16T09:44:25+00:00",
+      "summary": "AppLovin has proposed to acquire commerce data platform Criteo for $27.50 per share in cash, or about $1.5 billion, according to a news release from both companies.",
+      "score": 2.26,
+      "id": "1b0037f31675"
+    },
+    {
+      "title": "SEO, GEO, AEO, Oh My: A Marketer&#8217;s Decoder",
+      "url": "https://www.adweek.com/media/seo-geo-aeo-oh-my-a-marketers-decoder/",
+      "source": "Adweek",
+      "region": "international",
+      "topic": "marketing",
+      "published": "2026-12-16T09:24:18+00:00",
+      "summary": "",
+      "score": 2.22,
+      "id": "21c07514cbde"
+    },
+    {
+      "title": "JBL&#8217;s Niche Videos Helped Increase Site Traffic by 350%",
+      "url": "https://www.adweek.com/media/jbls-niche-videos-helped-increase-site-traffic-by-350/",
+      "source": "Adweek",
+      "region": "international",
+      "topic": "marketing",
+      "published": "2026-12-16T09:23:00+00:00",
+      "summary": "",
+      "score": 2.21,
+      "id": "2810f78481bc"
+    },
+    {
+      "title": "Deichmann lädt Gamer in eigene Roblox-Markenwelt",
+      "url": "https://www.horizont.net/marketing/deichmann-laedt-gamer-in-eigene-roblox-markenwelt-675950",
+      "source": "HORIZONT",
+      "region": "dach",
+      "topic": "marketing",
+      "published": "2026-12-16T10:26:11+00:00",
+      "summary": "Deichmann ist ab sofort auf der Gamingplattform Roblox aktiv. In dem mit Jung von Matt Nerd entwickelten Spiel können Userinnen und User ein Schuhgeschäft führen.",
+      "score": 4.34,
+      "id": "fe201f06a497"
+    },
+    {
+      "title": "Medienhüter nehmen Gesundheits-Influencer ins Visier",
+      "url": "https://www.horizont.net/medien/medienhueter-nehmen-gesundheits-influencer-ins-visier-675362",
+      "source": "HORIZONT",
+      "region": "dach",
+      "topic": "marketing",
+      "published": "2026-12-16T15:32:00+00:00",
+      "summary": "Viele Health- und Food-Influencer werben für Nahrungsergänzungsmittel. Rechtlich bewegen sich die Creators dabei auf dünnem Eis. Medienhüter nehmen den Bereich genauer unter die Lupe.",
+      "score": 2.98,
+      "id": "c1739226f05c"
+    },
+    {
+      "title": "AfD und BSW stimmen für Kündigung der Rundfunkverträge",
+      "url": "https://www.horizont.net/medien/afd-und-bsw-stimmen-fuer-kuendigung-der-rundfunkvertraege-676338",
+      "source": "HORIZONT",
+      "region": "dach",
+      "topic": "marketing",
+      "published": "2026-12-16T15:21:12+00:00",
+      "summary": "In Sachsen-Anhalt sollen die Rundfunk- und Medienstaatsverträge gekündigt werden. Der Landtag hat die Landesregierung aufgefordert, entsprechende Schritte einzuleiten.",
+      "score": 2.96,
+      "id": "1e75947e951d"
+    },
     {
       "title": "Martech-Rückblick: Das Jahr der KI-Agenten",
       "url": "https://www.horizont.net/tech/martech-rueckblick-das-jahr-der-ki-agenten-669251",
@@ -10,63 +109,30 @@
       "topic": "marketing",
       "published": "2026-12-15T22:34:00+00:00",
       "summary": "Im Jahr 2025 wurde viel experimentiert, 2026 sollte KI liefern: konkrete Anwendungen und spürbare Effizienz. Wurde das Ziel erreicht?",
-      "score": 4.72,
+      "score": 2.86,
       "id": "a4e10727fd34"
     },
     {
-      "title": "Frankreich verhängt 275 Millionen Euro Strafe gegen Meta",
-      "url": "https://www.horizont.net/medien/frankreich-verhaengt-275-millionen-euro-strafe-gegen-meta-675806",
+      "title": "Was \"You Can See Everything\" über gutes Marketing verrät",
+      "url": "https://www.horizont.net/marketing/was-you-can-see-everything-ueber-gutes-marketing-verraet-675710",
       "source": "HORIZONT",
       "region": "dach",
       "topic": "marketing",
-      "published": "2026-12-15T22:23:55+00:00",
-      "summary": "Werbeunternehmen sollen bei Meta ohne triftigen Grund keinen oder nur erschwerten Zugang zu wichtigen Kontrolldaten bekommen haben. Was die französische Wettbewerbsbehörde dem Konzern vorwirft.",
-      "score": 4.7,
-      "id": "6ab7b4dc1202"
+      "published": "2026-12-16T14:30:00+00:00",
+      "summary": "Der Dokumentarfilm über Elizabeth Holmes ist ein Überraschungserfolg - und hält einige spannende Erkenntnisse übers Marketing parat.",
+      "score": 2.85,
+      "id": "3438ee195e7a"
     },
     {
-      "title": "Warum eine gute KI-Strategie ihre eigenen Tools überleben muss",
-      "url": "https://www.horizont.net/marketing/warum-eine-gute-ki-strategie-ihre-eigenen-tools-ueberleben-muss-675628",
+      "title": "Zum Ende vom „ZDF Magazin Royale“: Was bleibt von Jan Böhmermann?",
+      "url": "https://www.horizont.net/medien/zum-ende-vom-zdf-magazin-royale-was-bleibt-von-jan-boehmermann-675975",
       "source": "HORIZONT",
       "region": "dach",
       "topic": "marketing",
-      "published": "2026-12-15T22:33:09+00:00",
-      "summary": "Wie lassen sich KI-gestützte Arbeitsprozesse nachhaltig etablieren, wenn sich die eingesetzten Technologien kontinuierlich verändern? Gerrit Gericke, Managing Director Technology bei Edelman Deutschland, vertritt dazu eine klare These: Die Einführung neuer KI-Tools allein macht noch keine erfolgreiche Transformation aus.",
-      "score": 2.72,
-      "id": "2e3d6f0b6ec7"
-    },
-    {
-      "title": "Wie Payback seinem Marktplatz zum Durchbruch verhelfen will",
-      "url": "https://www.horizont.net/marketing/wie-payback-seinem-marktplatz-zum-durchbruch-verhelfen-will-675413",
-      "source": "HORIZONT",
-      "region": "dach",
-      "topic": "marketing",
-      "published": "2026-12-15T22:32:54+00:00",
-      "summary": "Payback testet einen eigenen Marktplatz. Warum das keine Überraschung ist, sondern eine logische Konsequenz.",
-      "score": 2.72,
-      "id": "b735a96b06f6"
-    },
-    {
-      "title": "Berge&Meer: Bei dem Reiseveranstalter managt ein KI-Agent die Google-Analytics-Daten",
-      "url": "https://www.horizont.net/tech/bergemeer-bei-dem-reiseveranstalter-managt-ein-ki-agent-die-google-analytics-daten-674953",
-      "source": "HORIZONT",
-      "region": "dach",
-      "topic": "marketing",
-      "published": "2026-12-15T22:32:35+00:00",
-      "summary": "Beim Reiseveranstalter Berge & Meer wertet seit kurzem ein KI-Agent die Web- und Kampagnendaten von Google Analytics aus. Das spart eine Menge Zeit.",
-      "score": 2.72,
-      "id": "3bd7ffa51505"
-    },
-    {
-      "title": "„Big Tech Takeover“: Wer beherrscht den Markt der Zukunft?",
-      "url": "https://www.horizont.net/medien/big-tech-takeover-wer-beherrscht-den-markt-der-zukunft-668884",
-      "source": "HORIZONT",
-      "region": "dach",
-      "topic": "marketing",
-      "published": "2026-12-15T22:32:05+00:00",
-      "summary": "Die Marktdominanz der Big-Tech-Konzerne wird immer bedrohlicher. Politik, Regulierer und Publisher ringen um Gegenmaßnahmen.",
-      "score": 2.72,
-      "id": "501e07af73e0"
+      "published": "2026-12-16T14:28:00+00:00",
+      "summary": "Satire, investigative Recherche, Klamauk: Jan Böhmermanns „ZDF Magazin Royale“ war eine besondere TV-Sendung. Die einen bewunderten ihre Chuzpe - die anderen rieben sich an ihr.",
+      "score": 2.85,
+      "id": "ef537f0950bb"
     },
     {
       "title": "Settling For Good-Enough Identity Is Holding Marketers Back",
@@ -80,6 +146,28 @@
       "id": "44762978a463"
     },
     {
+      "title": "ChatGPT Has A Business Directory. How Much Can Brands Control What It Says?",
+      "url": "https://www.adexchanger.com/data-driven-thinking/chatgpt-has-a-business-directory-how-much-can-brands-control-what-it-says/",
+      "source": "AdExchanger",
+      "region": "international",
+      "topic": "adtech",
+      "published": "2026-12-16T05:35:04+00:00",
+      "summary": "<p>In November, OpenAI started letting eligible companies claim a verified business profile in ChatGPT. These companies can update their details, connect product feeds and see aggregated data on how people find them. If you submitted websites to Yahoo! in the late 1990s, you have seen this movie before: ChatGPT just launched a business directory. And [&#8230;]</p>\n<p>The post <a href=\"https://www.adexchanger.com/data-driven-thinking/chatgpt-has-a-business-directory-how-much-can-brands-control-what-it-says/\">ChatGPT Has A Business Directory. How Much Can Brands Control What It Says?</a> appeared first on <a href=\"https://www.adexchanger.com\">AdExchanger</a>.</p>",
+      "score": 3.74,
+      "id": "f2356e7a1c23"
+    },
+    {
+      "title": "They See Me Pre-Rollin‘ (They Hatin‘); Meta’s Agentic Shopping Subsidies",
+      "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-16122026/",
+      "source": "AdExchanger",
+      "region": "international",
+      "topic": "adtech",
+      "published": "2026-12-16T05:03:33+00:00",
+      "summary": "<p>Nobody Wants This  Roblox is rolling out pre-roll ads, and developers are rolling their eyes. Earlier this week, the online gaming platform announced that it was introducing pre-roll ads, initially just to a small number of users playing free-to-play games. The ads will be skippable after five seconds and QA’d to ensure they’re age appropriate. [&#8230;]</p>\n<p>The post <a href=\"https://www.adexchanger.com/daily-news-roundup/wednesday-16122026/\">They See Me Pre-Rollin‘ (They Hatin‘); Meta’s Agentic Shopping Subsidies</a> appeared first on <a href=\"https://www.adexchanger.com\">AdExchanger</a>.</p>",
+      "score": 3.67,
+      "id": "a7d6434ce324"
+    },
+    {
       "title": "As CTV Investment Grows, The Stakes Are Getting Higher For Local Advertisers",
       "url": "https://www.adexchanger.com/content-studio/as-ctv-investment-grows-the-stakes-are-getting-higher-for-local-advertisers/",
       "source": "AdExchanger",
@@ -87,7 +175,7 @@
       "topic": "adtech",
       "published": "2026-12-15T13:00:07+00:00",
       "summary": "<p>Streaming TV is heading into 2027 with more advertising dollars on the table and higher expectations for what those dollars need to deliver. Our new 2027 Streaming TV Advertiser Outlook, conducted by Advertiser Perceptions, finds that nearly three-quarters (73%) of advertisers plan to increase their CTV spending. What’s encouraging is where that money is coming [&#8230;]</p>\n<p>The post <a href=\"https://www.adexchanger.com/content-studio/as-ctv-investment-grows-the-stakes-are-getting-higher-for-local-advertisers/\">As CTV Investment Grows, The Stakes Are Getting Higher For Local Advertisers</a> appeared first on <a href=\"https://www.adexchanger.com\">AdExchanger</a>.</p>",
-      "score": 3.52,
+      "score": 2.0,
       "id": "2614841f4338"
     },
     {
@@ -111,94 +199,6 @@
       "summary": "<p>Agentic startups already have lots of competition; Meta is all in on Muse; and Google’s PMax gets an update.</p>\n<p>The post <a href=\"https://www.adexchanger.com/daily-news-roundup/monday-14122026/\">AI Agent Startups Face The Muse-ic; Can AI Finally Make Meta’s Message-Based Marketing Dreams Reality?</a> appeared first on <a href=\"https://www.adexchanger.com\">AdExchanger</a>.</p>",
       "score": 2.0,
       "id": "80809478f6ff"
-    },
-    {
-      "title": "Why AI Startup Veylan Sees Marketing Tech Becoming The New Enterprise Harness (Whatever That Means)",
-      "url": "https://www.adexchanger.com/ai/why-ai-startup-veylan-sees-marketing-tech-becoming-the-new-enterprise-harness-whatever-that-means/",
-      "source": "AdExchanger",
-      "region": "international",
-      "topic": "adtech",
-      "published": "2026-12-11T19:06:10+00:00",
-      "summary": "<p>When personal computers became a de facto part of people’s work lives, the metaphors of adoption were all about modern workaday experiences. You have a “desktop,” you do your work in an “office” and you check a “mail inbox.” But the agentic future, with its emphasis on intelligent nonhuman workers, is going back to pre-Industrial [&#8230;]</p>\n<p>The post <a href=\"https://www.adexchanger.com/ai/why-ai-startup-veylan-sees-marketing-tech-becoming-the-new-enterprise-harness-whatever-that-means/\">Why AI Startup Veylan Sees Marketing Tech Becoming The New Enterprise Harness (Whatever That Means)</a> appeared first on <a href=\"https://www.adexchanger.com\">AdExchanger</a>.</p>",
-      "score": 2.0,
-      "id": "9446d2b02d5f"
-    },
-    {
-      "title": "Last Names Are A Bad Way To Find Hispanic TV Viewers",
-      "url": "https://www.adexchanger.com/streamlined/last-names-are-a-bad-way-to-find-hispanic-tv-viewers/",
-      "source": "AdExchanger",
-      "region": "international",
-      "topic": "adtech",
-      "published": "2026-12-15T10:00:02+00:00",
-      "summary": "<p>Going into 2027, more connected TV publishers, including TelevisaUnivision, are saying hello (or hola) to agentic advertising.</p>\n<p>The post <a href=\"https://www.adexchanger.com/streamlined/last-names-are-a-bad-way-to-find-hispanic-tv-viewers/\">Last Names Are A Bad Way To Find Hispanic TV Viewers</a> appeared first on <a href=\"https://www.adexchanger.com\">AdExchanger</a>.</p>",
-      "score": 1.15,
-      "id": "d4cc2038c799"
-    },
-    {
-      "title": "Dollar General Brings Ads to Screens Near Its Stores",
-      "url": "https://www.adweek.com/commerce/dollar-general-brings-ads-to-screens-near-its-stores/",
-      "source": "Adweek",
-      "region": "international",
-      "topic": "marketing",
-      "published": "2026-12-15T15:09:36+00:00",
-      "summary": "Dollar General Media Network has partnered with adtech company Big Happy to bring digital out-of-home campaigns with custom-made 3D graphics to screens near Dollar General’s 21,000-plus stores.",
-      "score": 3.79,
-      "id": "8643ed4453d9"
-    },
-    {
-      "title": "OpenAI&#8217;s New Ads Turn a Single Day Into a Movie Trailer to Humanize ChatGPT",
-      "url": "https://www.adweek.com/creativity/openais-new-ads-turn-a-single-day-into-a-movie-trailer-to-humanize-chatgpt/",
-      "source": "Adweek",
-      "region": "international",
-      "topic": "marketing",
-      "published": "2026-12-15T10:31:20+00:00",
-      "summary": "Shot on 35mm film with real actors on location, the campaign relies on traditional cinematic craft to ground the technology in lived-in, human moments.",
-      "score": 3.21,
-      "id": "eb2cdf4857f4"
-    },
-    {
-      "title": "How health and wellness brands get ahead with TV during Q5",
-      "url": "https://digiday.com/sponsored/how-health-and-wellness-brands-get-ahead-with-tv-during-q5/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "region": "international",
-      "topic": "marketing",
-      "published": "2026-12-15T21:38:36+00:00",
-      "summary": "Partner insights from Tatari Americans head into January with hopes of experiencing love, acquiring money or even seeing a favorite sports team finally have a championship season in the new year. But health goals still top the 2027 New Year’s resolution lists for most U.S. consumers.&#160; A new study from MRI-Simmons found that 80% of [&#8230;]",
-      "score": 2.6,
-      "id": "3e468a2994c4"
-    },
-    {
-      "title": "Programmatic’s supply chain falls short of buyers’ demands as agencies seek to tighten control",
-      "url": "https://digiday.com/media-buying/programmatics-supply-chain-falls-short-of-buyers-demands-as-agencies-seek-to-tighten-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "region": "international",
-      "topic": "marketing",
-      "published": "2026-12-15T05:01:00+00:00",
-      "summary": "New research from Jounce Media exposes the delta between buyers’ programmatic preferences and reality, as agencies reassess their reliance on third parties, prepare for agentic buying.",
-      "score": 2.53,
-      "id": "575a2849dbc6"
-    },
-    {
-      "title": "Ad Tech Briefing: Ad tech consolidation in 2027 is shaping up to be a buyer’s market",
-      "url": "https://digiday.com/media/ad-tech-briefing-ad-tech-consolidation-in-2027-is-shaping-up-to-be-a-buyers-market/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "region": "international",
-      "topic": "marketing",
-      "published": "2026-12-15T05:01:00+00:00",
-      "summary": "Magnite’s acquisition of Yospace and Zeta Global’s purchase of Tealium offer indications of where strategic buyers see value, as margin pressure and AI accelerate the need for consolidation.",
-      "score": 2.53,
-      "id": "6a15a255f73d"
-    },
-    {
-      "title": "Cisco, Canva and Copyleaks are among this year’s Digiday AI Awards winners",
-      "url": "https://digiday.com/announcement/awards/cisco-canva-and-copyleaks-are-among-this-years-digiday-ai-awards-winners/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "region": "international",
-      "topic": "marketing",
-      "published": "2026-12-15T18:01:18+00:00",
-      "summary": "The 2026 Digiday AI Awards winners reflect an industry working to make artificial intelligence more accessible, useful and accountable. From tools that put advanced creative capabilities in more hands to systems that help organizations verify the authenticity of digital content, this year’s honorees demonstrate how AI is moving beyond experimentation and into everyday business operations. [&#8230;]",
-      "score": 2.15,
-      "id": "a5c5d88ab05d"
     }
   ]
 }
